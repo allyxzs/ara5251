@@ -1,7 +1,0 @@
-name: ara5251
-version: 1.0.0
-description: ARA 5251 Organizer Home Solar Energy circular agent (Crystal core, trilingual, local-first)
-authors:
-  - Allyson
-crystal: '>= 1.10.0'
-license: MIT
